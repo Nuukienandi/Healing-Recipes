@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healing Recipes - Your Healing Journey</title>
+    <link rel="stylesheet" href="welcome.css">
+</head>
+<body>
+    
+    <div class="bg-shape shape1"></div>
+    <div class="bg-shape shape2"></div>
+    <div class="bg-shape shape3"></div>
+    <div class="bg-shape shape4"></div>
+
+   
+    <div class="welcome-container">
+        <!-- Logo illustration -->
+        <div class="logo-wrapper">
+            <svg class="bowl-logo" width="140" height="140" viewBox="0 0 140 140">
+              
+                <path class="bowl-base" d="M 30 60 Q 30 95 70 102 Q 110 95 110 60 Z" 
+                      fill="#8b5a3c" opacity="0.9"/>
+                <path class="bowl-rim" d="M 28 60 Q 28 58 30 57 L 110 57 Q 112 58 112 60" 
+                      fill="#6b4423"/>
+                
+               
+                <circle class="food-item tomato" cx="55" cy="58" r="11" fill="#c44536"/>
+                <ellipse class="food-item avocado" cx="75" cy="55" rx="12" ry="13" fill="#7fa84f"/>
+                <ellipse class="avocado-pit" cx="75" cy="55" rx="6" ry="7" fill="#8b5a3c"/>
+                <path class="food-item carrot" d="M 90 60 L 96 48" stroke="#e67e22" stroke-width="8" stroke-linecap="round"/>
+                <path class="carrot-leaves" d="M 93 46 L 93 42 M 96 46 L 98 43" stroke="#7fa84f" stroke-width="2"/>
+                <ellipse class="food-item herb" cx="62" cy="68" rx="8" ry="5" fill="#52a675" transform="rotate(-15 62 68)"/>
+                
+                
+                <path class="steam steam1" d="M 50 48 Q 48 40 50 35" stroke="#d4a574" stroke-width="2" fill="none" opacity="0.6"/>
+                <path class="steam steam2" d="M 70 45 Q 68 37 70 32" stroke="#d4a574" stroke-width="2" fill="none" opacity="0.6"/>
+                <path class="steam steam3" d="M 88 50 Q 86 42 88 37" stroke="#d4a574" stroke-width="2" fill="none" opacity="0.6"/>
+            </svg>
+        </div>
+
+        
+        <div class="title-container">
+            <div class="decorative-line left-line"></div>
+            <h1 class="app-title">Healing Recipes</h1>
+            <div class="decorative-line right-line"></div>
+        </div>
+
+        
+        <p class="tagline">Nourishing recipes for body, mind & soul</p>
+
+      
+        <button class="btn-start" id="startBtn">
+            <span>Begin Your Journey</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+        </button>
+
+        
+        <button class="btn-learn" id="learnBtn">
+            <span>Discover What's Inside</span>
+            <svg class="chevron-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+        </button>
+    </div>
+
+    
+    <div class="drawer-overlay" id="drawerOverlay">
+        <div class="drawer-content" id="drawerContent">
+            <div class="drawer-handle"></div>
+            
+            <h2 class="drawer-title">What awaits you inside</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🌿</div>
+                    <h3 class="feature-title">Healing Recipes</h3>
+                    <p class="feature-desc">Carefully crafted meals targeting your specific health needs and symptoms</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🌸</div>
+                    <h3 class="feature-title">Cycle Support</h3>
+                    <p class="feature-desc">Hormone-balancing nutrition tailored to your monthly cycle phases</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">💚</div>
+                    <h3 class="feature-title">Mood & Wellness</h3>
+                    <p class="feature-desc">Food that nurtures your mental health and emotional balance</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🍃</div>
+                    <h3 class="feature-title">Natural Ingredients</h3>
+                    <p class="feature-desc">Simple, whole foods and healing herbs you can easily find</p>
+                </div>
+            </div>
+
+            <button class="btn-close" id="closeBtn">Got it, let's go!</button>
+        </div>
+    </div>
+
+    <script src="welcome.js"></script>
+</body>
+</html>
