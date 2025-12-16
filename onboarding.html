@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healing Recipes - Personalize Your Journey</title>
+    <link rel="stylesheet" href="onboarding.css">
+</head>
+<body>
+    <!-- Animated background shapes -->
+    <div class="bg-shape shape1"></div>
+    <div class="bg-shape shape2"></div>
+    <div class="bg-shape shape3"></div>
+    <div class="bg-shape shape4"></div>
+    <div class="bg-shape shape5"></div>
+
+    <!-- Floating decorative elements -->
+    <div class="floating-icons">
+        <!-- Leaves -->
+        <svg class="float-icon leaf-1" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#7fa84f" stroke-width="2">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+        </svg>
+        <svg class="float-icon leaf-2" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#52a675" stroke-width="2">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+        </svg>
+        <svg class="float-icon leaf-3" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8b5a3c" stroke-width="2" opacity="0.4">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+        </svg>
+        
+        <!-- Hearts -->
+        <svg class="float-icon heart-1" width="28" height="28" viewBox="0 0 24 24" fill="#c44536" opacity="0.4">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+        </svg>
+        <svg class="float-icon heart-2" width="24" height="24" viewBox="0 0 24 24" fill="#e67e22" opacity="0.3">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+        </svg>
+        
+        <!-- Herbs and sparkles -->
+        <svg class="float-icon herb-1" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#52a675" stroke-width="2">
+            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+        </svg>
+        <svg class="float-icon sparkle-1" width="24" height="24" viewBox="0 0 24 24" fill="#f5e6d3" opacity="0.6">
+            <polygon points="12 2 15 8.5 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 9 8.5 12 2"/>
+        </svg>
+        <svg class="float-icon sparkle-2" width="20" height="20" viewBox="0 0 24 24" fill="#d4a574" opacity="0.5">
+            <polygon points="12 2 15 8.5 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 9 8.5 12 2"/>
+        </svg>
+    </div>
+
+    <!-- Main container -->
+    <div class="onboarding-container">
+        <div class="onboarding-card">
+            <!-- Header -->
+            <div class="header">
+                <div class="icon-circle">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </div>
+                <h1 class="main-title">Personalize Your Journey</h1>
+                <p class="subtitle">Help us create your perfect healing recipe experience</p>
+            </div>
+
+            <!-- Progress bar -->
+            <div class="progress-container">
+                <div class="progress-info">
+                    <span class="progress-text">Step <span id="currentStep">1</span> of 5</span>
+                    <span class="progress-percent" id="progressPercent">20%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+
+            <!-- Steps content -->
+            <div class="steps-container" id="stepsContainer">
+                <!-- Step 1: Name & Welcome -->
+                <div class="step active" data-step="1">
+                    <div class="step-icon">👋</div>
+                    <h2 class="step-title">What should we call you?</h2>
+                    <p class="step-description">Your name helps us personalize your experience and make recipe recommendations feel more personal and caring.</p>
+                    <div class="input-group">
+                        <input 
+                            type="text" 
+                            id="userName" 
+                            class="text-input" 
+                            placeholder="Enter your name"
+                            maxlength="50"
+                        />
+                        <span class="input-hint">This will appear on your personalized dashboard</span>
+                    </div>
+                </div>
+
+                <!-- Step 2: Dietary Preferences -->
+                <div class="step" data-step="2">
+                    <div class="step-icon">🥗</div>
+                    <h2 class="step-title">Dietary Preferences & Lifestyle</h2>
+                    <p class="step-description">Select all the dietary approaches that resonate with you. We'll curate recipes that align with your chosen lifestyle and values.</p>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="vegetarian">
+                            <span class="option-emoji">🌱</span>
+                            <div class="option-content">
+                                <span class="option-title">Vegetarian</span>
+                                <span class="option-desc">Plant-based with dairy & eggs</span>
+                            </div>
+                        </button>
+                        <button class="option-btn" data-value="vegan">
+                            <span class="option-emoji">🌿</span>
+                            <div class="option-content">
+                                <span class="option-title">Vegan</span>
+                                <span class="option-desc">100% plant-based nutrition</span>
+                            </div>
+                        </button>
+                        <button class="option-btn" data-value="gluten-free">
+                            <span class="option-emoji">🌾</span>
+                            <div class="option-content">
+                                <span class="option-title">Gluten-Free</span>
+                                <span class="option-desc">No wheat, barley, or rye</span>
+                            </div>
+                        </button>
+                        <button class="option-btn" data-value="dairy-free">
+                            <span class="option-emoji">🥛</span>
+                            <div class="option-content">
+                                <span class="option-title">Dairy-Free</span>
+                                <span class="option-desc">No milk or milk products</span>
+                            </div>
+                        </button>
+                        <button class="option-btn" data-value="keto">
+                            <span class="option-emoji">🥑</span>
+                            <div class="option-content">
+                                <span class="option-title">Keto</span>
+                                <span class="option-desc">Low-carb, high-fat approach</span>
+                            </div>
+                        </button>
+                        <button class="option-btn" data-value="paleo">
+                            <span class="option-emoji">🍖</span>
+                            <div class="option-content">
+                                <span class="option-title">Paleo</span>
+                                <span class="option-desc">Whole foods, ancestral eating</span>
+                            </div>
+                        </button>
+                        <button class="option-btn" data-value="mediterranean">
+                            <span class="option-emoji">🫒</span>
+                            <div class="option-content">
+                                <span class="option-title">Mediterranean</span>
+                                <span class="option-desc">Heart-healthy, balanced diet</span>
+                            </div>
+                        </button>
+                        <button class="option-btn" data-value="none">
+                            <span class="option-emoji">🍽️</span>
+                            <div class="option-content">
+                                <span class="option-title">No Restrictions</span>
+                                <span class="option-desc">I eat everything!</span>
+                            </div>
+                        </button>
+                    </div>
+                    <p class="step-note">💡 Select multiple options if you follow a combination of approaches</p>
+                </div>
+
+                <!-- Step 3: Health Goals -->
+                <div class="step" data-step="3">
+                    <div class="step-icon">🎯</div>
+                    <h2 class="step-title">Your Wellness Goals</h2>
+                    <p class="step-description">What health outcomes are most important to you right now? Choose the areas where you'd like to see improvement through mindful nutrition.</p>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="immunity">
+                            <span class="option-emoji">🛡️</span>
+                            <div class="option-content">
+                                <span class="option-title">Boost Immunity</span>
+                                <span class="option-desc">Strengthen natural defenses</span>
+                            </div>
+                        </button>
+                        <button class="option-btn" data-value="digestion">
+                            <span class="option-emoji">🌸</span>
+                            <div class="option-content">
+                                <span class="option-title">Improve Digestion</span>
+                                <span class="option-desc">Better gut health & comfort</span>
+                            </div>
+                        </button>
+                        <button class="option-btn" data-value="inflammation">
+                            <span class="option-emoji">💚</span>
+                            <div class="option-content">
+                                <span class="option-title">Reduce Inflammation</span>
+                                <span class="option-desc">Natural anti-inflammatory support</span>
+                            </div>
+                        </button>
+                        <button class="option-btn" data-value="energy">
+                            <span class="option-emoji">⚡</span>
+                            <div class="option-content">
+                                <span class="option-title">Increase Energy</span>
+                                <span class="option-desc">Sustained vitality all day</span>
+                            </div>
+                        </button>
+                        <button class="option-btn" data-value="sleep">
+                            <span class="option-emoji">🌙</span>
+                            <div class="option-content">
+                                <span class="option-title">Better Sleep</span>
+                                <span class="option-desc">Restful, restorative nights</span>
+                            </div>
+                        </button>
+                        <button class="option-btn" data-value="heart">
+                            <span class="option-emoji">❤️</span>
+                            <div class="option-content">
+                                <span class="option-title">Heart Health</span>
+                                <span class="option-desc">Cardiovascular wellness</span>
+                            </div>
+                        </button>
+                        <button class="option-btn" data-value="stress">
+                            <span class="option-emoji">🧘</span>
+                            <div class="option-content">
+                                <span class="option-title">Manage Stress</span>
+                                <span class="option-desc">Mental clarity & calmness</span>
+                            </div>
+                        </button>
+                        <button class="option-btn" data-value="skin">
+                            <span class="option-emoji">✨</span>
+                            <div class="option-content">
+                                <span class="option-title">Skin Health</span>
+                                <span class="option-desc">Radiant, glowing complexion</span>
+                            </div>
+                        </button>
+                    </div>
+                    <p class="step-note">💡 Choose 2-4 goals for the most focused recommendations</p>
+                </div>
+
+                <!-- Step 4: Cooking Experience -->
+                <div class="step" data-step="4">
+                    <div class="step-icon">👨‍🍳</div>
+                    <h2 class="step-title">Your Cooking Comfort Level</h2>
+                    <p class="step-description">Be honest about your kitchen experience! We'll match you with recipes that fit your skill level and gradually help you grow as a home chef.</p>
+                    <div class="options-list">
+                        <button class="option-btn-single" data-value="beginner">
+                            <span class="option-emoji">🌱</span>
+                            <div class="option-content">
+                                <span class="option-title">Just Starting Out</span>
+                                <span class="option-desc">I'm new to cooking and prefer simple, step-by-step recipes with basic techniques</span>
+                            </div>
+                        </button>
+                        <button class="option-btn-single" data-value="intermediate">
+                            <span class="option-emoji">👨‍🍳</span>
+                            <div class="option-content">
+                                <span class="option-title">Getting Comfortable</span>
+                                <span class="option-desc">I can follow recipes confidently and know basic knife skills and cooking methods</span>
+                            </div>
+                        </button>
+                        <button class="option-btn-single" data-value="advanced">
+                            <span class="option-emoji">⭐</span>
+                            <div class="option-content">
+                                <span class="option-title">Experienced Cook</span>
+                                <span class="option-desc">I'm comfortable improvising, multi-tasking, and tackling complex recipes</span>
+                            </div>
+                        </button>
+                        <button class="option-btn-single" data-value="chef">
+                            <span class="option-emoji">🔥</span>
+                            <div class="option-content">
+                                <span class="option-title">Kitchen Expert</span>
+                                <span class="option-desc">I have professional skills or years of experience and love culinary challenges</span>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Step 5: Allergies & Special Needs -->
+                <div class="step" data-step="5">
+                    <div class="step-icon">⚠️</div>
+                    <h2 class="step-title">Allergies & Food Sensitivities</h2>
+                    <p class="step-description">Your safety is our priority. Let us know about any allergies, intolerances, or ingredients you need to avoid. We'll ensure all recommendations are safe for you.</p>
+                    <div class="allergies-section">
+                        <label for="allergies" class="input-label">
+                            <span class="label-icon">🔒</span>
+                            List any allergens or ingredients to avoid
+                        </label>
+                        <textarea 
+                            id="allergies" 
+                            class="text-area" 
+                            placeholder="Examples: tree nuts, shellfish, soy, nightshades, FODMAPs..."
+                            rows="4"
+                        ></textarea>
+                        <span class="input-hint">💡 Include both severe allergies and mild sensitivities. Be specific for best results!</span>
+                    </div>
+                    
+                    <div class="time-preference">
+                        <label for="timePreference" class="input-label">
+                            <span class="label-icon">⏰</span>
+                            How much time can you typically spend cooking?
+                        </label>
+                        <div class="time-options">
+                            <button class="time-btn" data-value="quick">
+                                <span class="time-duration">15-20 min</span>
+                                <span class="time-label">Quick & Easy</span>
+                            </button>
+                            <button class="time-btn" data-value="moderate">
+                                <span class="time-duration">30-45 min</span>
+                                <span class="time-label">Moderate</span>
+                            </button>
+                            <button class="time-btn" data-value="elaborate">
+                                <span class="time-duration">1+ hour</span>
+                                <span class="time-label">Love to Cook</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <div class="navigation">
+                <button class="btn-back" id="btnBack" disabled>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 12H5M12 19l-7-7 7-7"/>
+                    </svg>
+                    Back
+                </button>
+                <button class="btn-next" id="btnNext">
+                    Continue
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="onboarding.js"></script>
+</body>
+</html>
